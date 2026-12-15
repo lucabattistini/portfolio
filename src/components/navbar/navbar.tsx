@@ -80,7 +80,7 @@ export function Navbar() {
             <li>
               <a
                 className="text-primary hover:text-accent font-sans text-xl font-bold transition select-none"
-                href="/resume.pdf"
+                href="/luca-battistini-resume.pdf"
                 download
                 target="_blank"
                 rel="noopener noreferrer"

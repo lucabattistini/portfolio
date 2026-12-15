@@ -8,20 +8,18 @@ export function About() {
           I am a born and raised Italian software engineer who tries to make the www a better place.
         </p>
         <p>
-          Over time, I moved from crafting interfaces to designing the systems behind them —
-          focusing on scalable frontend architectures and the platform foundations that support
-          them. I am most engaged where complexity emerges and structure, clarity, and long-term
-          thinking become essential.
+          Over time, I moved from crafting interfaces to designing what sits behind them: scalable
+          frontend architectures and the platforms they run on. I do my best work where things get
+          complex and structure starts to matter.
         </p>
         <p>
-          I care about developer experience, architectural sustainability, and pragmatic AI-assisted
-          workflows. My goal is simple: build systems that scale technically and enable teams to
-          move faster with confidence.
+          I care about developer experience and code that ages well. AI is part of how I work, and I
+          use it like any other tool, with clear rules and output a person can review. My goal is
+          simple: build software that scales and help teams move faster with confidence.
         </p>
         <p>
-          Today, I work independently, partnering with companies across Italian and international
-          markets to help evolve complex systems — starting from the frontend and shaping the
-          platforms that sustain them over time.
+          Today I work independently with companies in Italy and abroad, helping their products
+          grow, from the frontend down to the platform underneath.
         </p>
       </Section.Reveal>
     </Section>

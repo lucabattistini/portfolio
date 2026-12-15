@@ -1,7 +1,8 @@
 export const siteConfig = {
   name: 'Luca Battistini',
   title: 'Luca Battistini — Senior Software Engineer',
-  description: 'Hands-on software engineering with experience in technical leadership roles.',
+  description:
+    'Senior software engineer working across frontend architecture, platforms, and design engineering, with experience in technical leadership.',
   url: 'https://lucabattistini.dev',
   jobTitle: 'Senior Software Engineer',
   socials: {
