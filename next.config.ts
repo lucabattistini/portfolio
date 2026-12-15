@@ -1,6 +1,15 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      {
+        source: '/resume.pdf',
+        destination: '/luca-battistini-resume.pdf',
+        permanent: true,
+      },
+    ];
+  },
   turbopack: {
     rules: {
       '*.svg': {

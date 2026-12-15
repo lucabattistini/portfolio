@@ -21,7 +21,20 @@ const experiences: Experience[] = [
       {
         jobTitle: 'Independent Senior Software Engineer',
         description:
-          'I partner with companies that need to bring structure to complex frontend ecosystems. I design scalable architectures, evolve platform foundations, and improve developer experience across teams — balancing technical robustness with organizational clarity.',
+          'I work with product teams whose frontend has outgrown its original design. I bring structure to the architecture, strengthen the platform foundations it runs on, and set up workflows that let teams ship with confidence, so the codebase gets easier to work in, not harder.',
+      },
+    ],
+  },
+  {
+    slug: 'superaligned',
+    location: 'Cesena, Italy',
+    company: 'Superaligned',
+    period: 'Feb 2026 - Jan 2027',
+    roles: [
+      {
+        jobTitle: 'Founding Engineer',
+        description:
+          'Joined an early-stage startup as a founding engineer, shaping its initial technical stack and the internal tools the team builds on.',
       },
     ],
   },
